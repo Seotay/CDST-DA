@@ -4,7 +4,7 @@
 
 `Master's Thesis (2027.02)` · `Domain Adaptation`
 
-**A cross-domain style transfer-augmented learning** framework for image classification under **domain shift**. It uses **AdaIN** to exchange visual styles between a data-rich source domain and a label-scarce target domain, and trains a **ResNet18** classifier jointly on the original and the stylized images.
+**A cross-domain style transfer-augmented learning** framework for image classification under **domain shift**. It uses **Adaptive Instance Normalization (AdaIN)** to exchange visual styles between a data-rich source domain and a label-scarce target domain, and trains a **ResNet18** classifier jointly on the original and the stylized images.
 
 ---
 
