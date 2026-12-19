@@ -1,8 +1,0 @@
-[Epoch 125] [Train] Loss: 7.740611, Content: 12.386830, Style: 4.643131
-[Epoch 125] [Validation] Loss: 7.107485, Content: 11.292209, Style: 4.317669
-        Validation F1 improved Saving model: checkpoints\OfficeHome\ratio_0.5\AdaIN\Art_Clipart_adain.pt
-
-[Results Summary]
-Total training time: 42 min 15.95 sec
-Loaded best model.
-[Best Model Validation] Loss: 7.899616, Content: 12.577344, Style: 4.781131

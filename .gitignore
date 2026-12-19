@@ -9,7 +9,7 @@ __pycache__/
 .ipynb_checkpoints/
 .DS_Store
 # Not pushed
-figures/
 visualization/
 example/
 image.png
+log/

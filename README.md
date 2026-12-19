@@ -103,13 +103,13 @@ Features of the source test set (▲) and the target test set (●), extracted b
 Synthetic images generated with different $\alpha$. With $\alpha = 0$ the source statistics are kept, and with $\alpha = 1$ the target statistics are used.
 
 <p align="center">
-  <img src="./figures/ex_visualization.png" alt="AdaIN style transfer" width="650"/>
+  <img src="./figures/style_transfer_alpha_general.png" alt="AdaIN style transfer" width="650"/>
   <br/>
   <em>Figure: AdaIN style transfer on general content / style images with different α.</em>
 </p>
 
 <p align="center">
-  <img src="./figures/Art_Clipart_visualization.png" alt="Art to Clipart" width="650"/>
+  <img src="./figures/style_transfer_alpha_art_clipart.png" alt="Art to Clipart" width="650"/>
   <br/>
   <em>Figure: Cross-domain style transfer on OfficeHome (Source: Art → Target: Clipart) with different α.</em>
 </p>

@@ -1,7 +1,0 @@
-[Results Summary]
-Total training time: 23 min 30.34 sec
-Loaded best model.
-[Best Model Source Validation] Loss: 1.8528, Acc: 0.6779, F1: 0.6724
-[Best Model Source Test] Loss: 2.0997, Acc: 0.6250, F1: 0.6094
-[Best Model Target Validation] Loss: 5.1084, Acc: 0.2156, F1: 0.1603
-[Best Model Target Test] Loss: 5.3318, Acc: 0.1835, F1: 0.1275                                                                                                                                                                                                                                                
