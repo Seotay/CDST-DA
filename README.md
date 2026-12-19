@@ -45,7 +45,7 @@
 
 ### Quantitative Results
 
-Average over the 12 OfficeHome adaptation tasks with 10% labeled target data. The baseline is the same classifier trained without style transfer. The H-score is the harmonic mean of the source and target accuracy.
+- Average over the 12 OfficeHome adaptation tasks with 10% labeled target data. The baseline is the same classifier trained without style transfer. The H-score is the harmonic mean of the source and target accuracy.
 
 | Metric | Baseline | Ours | Gain |
 |---|:---:|:---:|:---:|
@@ -57,7 +57,7 @@ Average over the 12 OfficeHome adaptation tasks with 10% labeled target data. Th
 
 
 #### t-SNE Feature Visualization
-Features of the source test set (▲) and the target test set (●), extracted by the classifier trained with `TARGET_TRAIN_RATIO` = 0.1. Samples of the same class from the two domains form shared clusters, which shows that the two domains are aligned at the class level.
+- Features of the source test set (▲) and the target test set (●), extracted by the classifier trained with `TARGET_TRAIN_RATIO` = 0.1. Samples of the same class from the two domains form shared clusters, which shows that the two domains are aligned at the class level.
 
 <p align="center">
   <img src="./figures/tsne_AdaIN_cls_ratio_0.1_source_target_part1_test.png" alt="t-SNE" width="800"/>
@@ -66,7 +66,7 @@ Features of the source test set (▲) and the target test set (●), extracted b
 </p>
 
 #### Style Transfer Strength
-Synthetic images generated with different $\alpha$. With $\alpha = 0$ the source statistics are kept, and with $\alpha = 1$ the target statistics are used.
+- Synthetic images generated with different $\alpha$. With $\alpha = 0$ the source statistics are kept, and with $\alpha = 1$ the target statistics are used.
 
 <p align="center">
   <img src="./figures/synthetic_images_coco_wikiart.png" alt="AdaIN style transfer" width="650"/>
@@ -91,7 +91,7 @@ Synthetic images generated with different $\alpha$. With $\alpha = 0$ the source
 </p>
 
 #### Step 1. Download and preprocess OfficeHome
-Download OfficeHome, put the four domain folders under `./data/OfficeHome/`, and create one image list per domain named `{Domain}_filtered.txt`, in the format below. Each line holds an image path relative to `./data/OfficeHome/` and its class label:
+- Download OfficeHome, put the four domain folders under `./data/OfficeHome/`, and create one image list per domain named `{Domain}_filtered.txt`, in the format below. Each line holds an image path relative to `./data/OfficeHome/` and its class label:
 
 ```
 ./Art/Drill/00014.jpg 0
@@ -99,7 +99,7 @@ Download OfficeHome, put the four domain folders under `./data/OfficeHome/`, and
 ```
 
 #### Step 2. Download the VGG19 weights
-Put the ImageNet-pretrained VGG19 weights at `./checkpoints/vgg19_weights/vgg19-dcbb9e9d.pth`.
+- Put the ImageNet-pretrained VGG19 weights at `./checkpoints/vgg19_weights/vgg19-dcbb9e9d.pth`.
 
 
 #### Data & Checkpoint Folder Configuration
@@ -126,16 +126,16 @@ checkpoints/
 
 ## How to Train
 
-Hyperparameters are set as constants at the top of each script. There are no command-line arguments.
+- Hyperparameters are set as constants at the top of each script. There are no command-line arguments.
 
 #### Step 1. Train AdaIN style transfer (Stage 1)
-Set `SOURCE`, `TARGET` and `TARGET_TRAIN_RATIO` in `main_adain.py`, then run:
+- Set `SOURCE`, `TARGET` and `TARGET_TRAIN_RATIO` in `main_adain.py`, then run:
 ```bash
 python main_adain.py
 ```
 
 #### Step 2. Joint training with classification (Stage 2)
-Set `ADAIN_CHECKPOINT` in `main.py` to the Stage 1 checkpoint, then run:
+- Set `ADAIN_CHECKPOINT` in `main.py` to the Stage 1 checkpoint, then run:
 ```bash
 python main.py
 ```
