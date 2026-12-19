@@ -1,0 +1,15 @@
+checkpoints/
+data/
+trash/
+
+
+__pycache__/
+.vscode/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+# Not pushed
+figures/
+visualization/
+example/
+image.png
