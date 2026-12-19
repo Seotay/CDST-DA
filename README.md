@@ -8,16 +8,6 @@
 
 ---
 
-## Workflow Overview
-
-<p align="center">
-  <img src="./figures/workflow.png" alt="Workflow" width="800"/>
-  <br/>
-  <em>Figure: Cross-domain style transfer (AdaIN) and joint optimization with the classification task.</em>
-</p>
-
----
-
 ## Overview
 
 ### Problem
@@ -44,6 +34,12 @@
 ## Method
 
 ### Architecture
+
+<p align="center">
+  <img src="./figures/workflow.png" alt="Workflow" width="800"/>
+  <br/>
+  <em>Figure: Cross-domain style transfer (AdaIN) and joint optimization with the classification task.</em>
+</p>
 
 | Module | Network | Training |
 |---|---|---|
