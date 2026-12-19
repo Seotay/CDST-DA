@@ -32,14 +32,14 @@
 
 ---
 
-## Key Contributions
+### Key Contributions
 - **Bidirectional style transfer**: source images are re-rendered in the target style and target images in the source style, using a shared frozen VGG19 encoder and a shared decoder.
 - **Joint training**: a ResNet18 classifier is trained on the original and the stylized images of both domains, with content, style and classification losses together.
 - **Evaluation with limited target data**: evaluated on **OfficeHome** where only a small part of the target domain is used for training (`TARGET_TRAIN_RATIO` = 0.1 / 0.3 / 0.5).
 
 
 
-## Key Results
+# Key Results
 
 ### Quantitative Results
 
