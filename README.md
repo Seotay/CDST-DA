@@ -31,43 +31,13 @@
 
 ---
 
-## Method
-
-### Architecture
+## Workflow Summary
 
 <p align="center">
   <img src="./figures/workflow.png" alt="Workflow" width="800"/>
   <br/>
   <em>Figure: Cross-domain style transfer (AdaIN) and joint optimization with the classification task.</em>
 </p>
-
-| Module | Network | Training |
-|---|---|---|
-| Style Encoder $E$ | VGG19 up to `relu4_1` (ImageNet-pretrained) | Frozen |
-| Decoder $G$ | Mirror of the VGG19 encoder | Trainable (shared by both directions) |
-| Classifier $f, h$ | ResNet18 encoder + linear head (65 classes) | Trainable |
-
-### Adaptive Instance Normalization
-AdaIN keeps the **content** (shape) of image $x$ and swaps in the **style** (color, texture) of image $y$ by replacing the channel-wise mean $\mu$ and standard deviation $\sigma$ of the features:
-
-```math
-\mathrm{AdaIN}(x, y) = \sigma(y)\left(\frac{x - \mu(x)}{\sigma(x)}\right) + \mu(y)
-```
-
-- Applied in **both directions**: source → target style, and target → source style.
-- The style strength is set by $\alpha \in [0, 1]$ (`MIXING_WEIGHT`): $\alpha = 0$ keeps the original style, and $\alpha = 1$ fully applies the other domain's style.
-
-### Loss Functions
-
-```math
-\mathcal{L}_{total} = \lambda_{cls}\,\mathcal{L}_{cls} + \lambda_{c}\,\mathcal{L}_{content} + \lambda_{s}\,\mathcal{L}_{style}
-```
-
-| Loss | Role |
-|---|---|
-| $\mathcal{L}_{content}$ | Keeps the content of the original image in the stylized image |
-| $\mathcal{L}_{style}$ | Matches the style (feature mean / std) of the stylized image to the other domain |
-| $\mathcal{L}_{cls}$ | Cross entropy on the original and stylized images of both domains |
 
 ---
 
