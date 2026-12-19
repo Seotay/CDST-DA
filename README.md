@@ -8,7 +8,15 @@
 
 ---
 
-## Overview
+## Workflow Overview
+
+<p align="center">
+  <img src="./figures/workflow.png" alt="Workflow" width="800"/>
+  <br/>
+  <em>Figure: Cross-domain style transfer (AdaIN) and joint optimization with the classification task.</em>
+</p>
+
+---
 
 ### Problem
 - **Domain Shift**: a model trained on one data distribution loses accuracy when it is deployed in an environment with a different distribution.
@@ -29,19 +37,9 @@
 - **Joint training**: a ResNet18 classifier is trained on the original and the stylized images of both domains, with content, style and classification losses together.
 - **Evaluation with limited target data**: evaluated on **OfficeHome** where only a small part of the target domain is used for training (`TARGET_TRAIN_RATIO` = 0.1 / 0.3 / 0.5).
 
----
 
-## Workflow Summary
 
-<p align="center">
-  <img src="./figures/workflow.png" alt="Workflow" width="800"/>
-  <br/>
-  <em>Figure: Cross-domain style transfer (AdaIN) and joint optimization with the classification task.</em>
-</p>
-
----
-
-## Results
+## Key Results
 
 ### Quantitative Results
 
