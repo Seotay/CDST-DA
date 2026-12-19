@@ -174,22 +174,17 @@ python main.py
 
 ## Key Arguments
 
-| Argument | Description |
-|---|---|
-| `DATASET` | Dataset name (default: `OfficeHome`) |
-| `SOURCE` / `TARGET` | Source and target domains: `Art`, `Clipart`, `Product`, `Real_World` |
-| `TARGET_TRAIN_RATIO` | Ratio of labeled target training data (Stage 1 default: 0.3, Stage 2 default: 0.1) |
-| `MIXING_WEIGHT` | Style transfer strength $\alpha$ (default: 1.0) |
-| `BATCH_SIZE` | Training batch size (Stage 1: 64, Stage 2: 8) |
-| `EPOCHS` / `PATIENCE` | Max epochs and early stopping patience (Stage 1: 500 / 50, Stage 2: 100 / 20) |
-| `LEARNING_RATE` | Stage 1 decoder learning rate, Adam (default: 1e-4) |
-| `DECODER_LR` / `ENCODER_LR` / `CLASSIFIER_LR` | Stage 2 learning rates for decoder / ResNet18 / head, AdamW (default: 1e-5 / 3e-5 / 1e-3) |
-| `WEIGHT_DECAY` | Weight decay (default: 5e-5) |
-| `CONTENT_WEIGHT` / `STYLE_WEIGHT` | $\lambda_c$ / $\lambda_s$ (Stage 1: 0.5 / 0.5, Stage 2: 0.1 / 0.1) |
-| `CLS_WEIGHT` | $\lambda_{cls}$, Stage 2 only (default: 1.0) |
-| `ADAIN_CHECKPOINT` | Path to the Stage 1 checkpoint loaded in Stage 2 (required) |
-
-Both stages use a CosineAnnealingLR scheduler and mixed precision (AMP).
+| Argument | Description | Stage 1 | Stage 2 |
+|---|---|:---:|:---:|
+| `SOURCE` / `TARGET` | Source / target domain (`Art`, `Clipart`, `Product`, `Real_World`) | ✓ | ✓ |
+| `TARGET_TRAIN_RATIO` | Ratio of target data used for training | 0.3 | 0.1 |
+| `MIXING_WEIGHT` | Style strength $\alpha$ | 1.0 | 1.0 |
+| `BATCH_SIZE` | Batch size | 64 | 8 |
+| `EPOCHS` | Max epochs | 500 | 100 |
+| `CONTENT_WEIGHT` | Content loss weight $\lambda_c$ | 0.5 | 0.1 |
+| `STYLE_WEIGHT` | Style loss weight $\lambda_s$ | 0.5 | 0.1 |
+| `CLS_WEIGHT` | Classification loss weight $\lambda_{cls}$ | – | 1.0 |
+| `ADAIN_CHECKPOINT` | Stage 1 checkpoint to load | – | required |
 
 ---
 
